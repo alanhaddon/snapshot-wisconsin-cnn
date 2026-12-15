@@ -90,8 +90,9 @@ This writes blind sheets to `results/audit/`. Once the CSVs are filled in,
 
 ## 3. Pretrained pipeline (outside the course rules)
 
-On the `pretrained-pipeline` branch (or `deer-vs-other`, which includes it).
-Needs `data/processed/index.csv` from section 1.
+To build the Deer Finder app from these models, follow
+[app/BUILD_FROM_SCRATCH.md](../app/BUILD_FROM_SCRATCH.md) instead. This section
+needs `data/processed/index.csv` from section 1.
 
 ```powershell
 python -m venv .venv-pre
@@ -126,8 +127,6 @@ Outputs: `results/pretrained/summary_sn_all.csv`, `per_class_sn_all.csv`,
 `onnx2torch`, which upgrades protobuf.
 
 ### Deer against other
-
-On the `deer-vs-other` branch:
 
 ```powershell
 .venv-pre/Scripts/python pretrained/deer_vs_other.py --name species_models --calibration isotonic --full full_s42_288_e15 full_s43_288_e15 --crop crop_s42_224_e15 crop_s43_224_e15 sn_s42_320_e8 speciesnet_zs

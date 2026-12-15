@@ -1,0 +1,5 @@
+models/
+build/
+dist/
+check_core_results.csv
+*.png
